@@ -1,0 +1,46 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (contains API keys — never commit)
+.env
+
+# ChromaDB vector store (large binary files)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+api_server.log
+api_error.log
+streamlit.log
+streamlit_error.log
+
+# Data / feedback
+data/feedback.json
+
+# Temp scripts
+start_api.ps1
+C:/Temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/

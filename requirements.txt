@@ -1,0 +1,35 @@
+# ── Web framework ─────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ── LangChain / LangGraph (community handles Chroma + HF embeddings)
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-groq
+langgraph
+
+# ── Vector store ──────────────────────────────────────────────
+chromadb
+
+# ── Embeddings (local, no API key) ────────────────────────────
+sentence-transformers
+
+# ── Pydantic ──────────────────────────────────────────────────
+pydantic
+pydantic-settings
+
+# ── HTTP / async ──────────────────────────────────────────────
+httpx
+aiofiles
+python-dotenv
+
+# ── UI ────────────────────────────────────────────────────────
+streamlit
+pandas
+
+# ── Testing ───────────────────────────────────────────────────
+pytest
+pytest-asyncio
